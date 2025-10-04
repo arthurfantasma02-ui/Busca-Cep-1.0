@@ -1,0 +1,115 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header estilo Correios */
+header {
+  background: #005ca9; /* azul Correios */
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 4px solid #ffcb05; /* amarelo Correios */
+}
+
+header nav {
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+header h2 {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: normal;
+}
+
+/* Área principal */
+main {
+  background: #fff;
+  max-width: 600px;
+  width: 90%;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+}
+
+main label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+main input,
+main select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+main input:focus,
+main select:focus {
+  border-color: #005ca9;
+  box-shadow: 0px 0px 5px rgba(0, 92, 169, 0.4);
+}
+
+/* Botão Correios */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #005ca9;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #00427a;
+}
+
+/* Resultado */
+#Resultado,
+#logradouro,
+#bairro,
+#cidade,
+#cepDigitado {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Rodapé */
+footer {
+  margin-top: auto;
+  background: #005ca9;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  border-top: 4px solid #ffcb05;
+}

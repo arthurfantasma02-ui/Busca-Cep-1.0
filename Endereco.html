@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca CEP</title>
+    <link rel="stylesheet" href="Endereco.css">
+</head>
+<body>
+    
+   <header>
+    <nav>Correios</nav>
+    <h2>Busca CEP</h2>
+
+</header>
+<main><label for="cep">Digite um CEP:</label>
+<input id="cep" type="number" name="cep" placeholder="Não utilize numero de casa/apto/lote/predio ou abreviação.">
+    
+
+    <label for="">Esse CEP é de:</label>
+    <select>
+        <option value="">Todos</option>
+        <option value="">Localidade/Logradouro</option>
+        <option value="">CEP Promocional</option>
+        <option value="">Caixa Postal Comunitaria</option>
+        <option value="">Grande Usuário</option>
+        <option value="">Unidade Operacional</option>
+    </select>
+    <button id="buscacep">Buscar</button>
+<p id="Resultado"></p>
+    <p id="logradouro"></p>
+    <p id="bairro"></p>
+    <p id="cidade"></p>
+    <p id="cepDigitado"></p> </main>
+
+<footer>
+    <p>© Copyright 2024 Correios</p>
+</footer>
+<script src="Endereco.js"></script>
+</body>
+</html>
